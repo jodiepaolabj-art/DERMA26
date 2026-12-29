@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d">
+<title id="t">Fotoprotección</title><desc id="d">Ilustración educativa editorial en tonos crema, rosa suave y vino.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8f5"/><stop offset="1" stop-color="#f0dadd"/></linearGradient>
+ <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eab6be"/><stop offset="1" stop-color="#ad6578"/></linearGradient>
+ <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#934d64"/><stop offset="1" stop-color="#5c3446"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#704454" flood-opacity=".14"/></filter>
+</defs>
+<rect width="800" height="520" rx="34" fill="url(#bg)"/>
+<circle cx="680" cy="95" r="75" fill="#fff" opacity=".38"/><circle cx="105" cy="420" r="100" fill="#fff" opacity=".32"/>
+
+<g filter="url(#shadow)"><circle cx="250" cy="200" r="90" fill="#f2bf75"/><g stroke="#d99c55" stroke-width="11" stroke-linecap="round"><path d="M250 72V35 M250 365V328 M122 200H85 M415 200H378 M160 110L133 83 M340 290L367 317 M340 110L367 83 M160 290L133 317"/></g><path d="M430 195 H570 L548 405 Q545 430 520 430 H480 Q455 430 452 405Z" fill="#fffdfa" stroke="#d5b3b8" stroke-width="7"/><rect x="450" y="160" width="100" height="44" rx="12" fill="url(#wine)"/><rect x="475" y="125" width="50" height="40" rx="7" fill="#9b6878"/><rect x="468" y="270" width="64" height="54" rx="15" fill="#f5d8d5"/><text x="500" y="305" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#7b4054">SPF</text></g><text x="400" y="485" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#6e4353">Fotoprotección todos los días</text>
+
+</svg>

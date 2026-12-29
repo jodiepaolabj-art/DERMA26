@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d">
+<title id="t">Rosácea ocular y superficie del ojo</title><desc id="d">Ilustración educativa editorial en tonos crema, rosa suave y vino.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8f5"/><stop offset="1" stop-color="#f0dadd"/></linearGradient>
+ <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eab6be"/><stop offset="1" stop-color="#ad6578"/></linearGradient>
+ <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#934d64"/><stop offset="1" stop-color="#5c3446"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#704454" flood-opacity=".14"/></filter>
+</defs>
+<rect width="800" height="520" rx="34" fill="url(#bg)"/>
+<circle cx="680" cy="95" r="75" fill="#fff" opacity=".38"/><circle cx="105" cy="420" r="100" fill="#fff" opacity=".32"/>
+
+<path d="M120 265 Q400 65 680 265 Q400 465 120 265Z" fill="#fffdfa" stroke="#bd8290" stroke-width="9"/><path d="M210 265 Q400 115 590 265 Q400 415 210 265Z" fill="#f2d6d6"/><circle cx="400" cy="265" r="94" fill="#8d536b"/><circle cx="400" cy="265" r="55" fill="#553848"/><circle cx="430" cy="232" r="19" fill="#fff"/><path d="M155 170 Q400 30 645 170 M155 360 Q400 500 645 360" fill="none" stroke="#d99da7" stroke-width="13" stroke-linecap="round"/><text x="400" y="485" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#6e4353">La salud ocular también forma parte del cuidado</text>
+
+</svg>

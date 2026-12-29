@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d">
+<title id="t">Procedimientos dermatológicos</title><desc id="d">Ilustración educativa editorial en tonos crema, rosa suave y vino.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8f5"/><stop offset="1" stop-color="#f0dadd"/></linearGradient>
+ <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eab6be"/><stop offset="1" stop-color="#ad6578"/></linearGradient>
+ <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#934d64"/><stop offset="1" stop-color="#5c3446"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#704454" flood-opacity=".14"/></filter>
+</defs>
+<rect width="800" height="520" rx="34" fill="url(#bg)"/>
+<circle cx="680" cy="95" r="75" fill="#fff" opacity=".38"/><circle cx="105" cy="420" r="100" fill="#fff" opacity=".32"/>
+
+<g filter="url(#shadow)"><rect x="280" y="95" width="240" height="275" rx="32" fill="#fffdfa" stroke="#d6b4bc" stroke-width="7"/><rect x="320" y="135" width="160" height="75" rx="18" fill="#f3dfe0"/><circle cx="400" cy="173" r="22" fill="#8d5067"/><rect x="350" y="250" width="100" height="12" rx="6" fill="#d9b6bd"/><rect x="350" y="280" width="100" height="12" rx="6" fill="#d9b6bd"/><path d="M400 370 V420 M340 420 H460" stroke="#8d5067" stroke-width="12" stroke-linecap="round"/></g><path d="M145 145 L215 215 M585 145 L655 215 M145 330 L215 260 M585 330 L655 260" stroke="#d58c9c" stroke-width="9" stroke-linecap="round"/><circle cx="145" cy="145" r="18" fill="#f4c4ca"/><circle cx="655" cy="145" r="18" fill="#f4c4ca"/><text x="400" y="485" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#6e4353">Procedimientos realizados por personal capacitado</text>
+
+</svg>
